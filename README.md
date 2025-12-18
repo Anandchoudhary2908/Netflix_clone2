@@ -1,21 +1,9 @@
-<<<<<<< HEAD
-# Netflix_clone
-This is a netflix clone website and it is a responsive website and here you can also use this on different devices.
-=======
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> 1fa8a44 (First commit)
+Setup instructions
+step 1:> open cmd terminal
+step 2:> type npm create vite@latest
+step 3:> Add your project name 
+step 4:> Select react
+step 5:> select javascript
+step 6:> hit enter then it install your react + vite template
+![WhatsApp Image 2025-12-18 at 17 51 52](https://github.com/user-attachments/assets/a2543e69-d61a-47fb-90b1-b78ea4a9c08b)
+![WhatsApp Image 2025-12-18 at 17 51 53](https://github.com/user-attachments/assets/5acbae4f-751f-4243-b34e-a3e6c86c3407)
